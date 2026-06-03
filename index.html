@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HomePro - Professional home repair and improvement services. Fast, friendly, and reliable solutions for your home.">
+    <meta name="keywords" content="home repair, maintenance, improvement, plumbing, HVAC">
+    <meta name="author" content="HomePro">
+    
+    <title>HomePro - Home Repair & Improvement Services</title>
+    
+    <!-- Bootstrap 5 CSS from CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ===================================== -->
+    <!-- HEADER & NAVIGATION START -->
+    <!-- Primary navigation and branding -->
+    <!-- ===================================== -->
+    <header id="header" class="header-section">
+        <!-- Sticky Navigation Bar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top navbar-custom">
+            <div class="container-fluid">
+                
+              <!-- Logo Section -->
+                <a class="navbar-brand" href="#hero">
+                    <img 
+                        src="assets/images/nav-logo.png" 
+                        alt="HomePro Logo" 
+                        class="navbar-logo-image"
+                        height="40"
+                    >
+                </a>
+                
+                <!-- Mobile Hamburger Toggle -->
+                <button 
+                    class="navbar-toggler" 
+                    type="button" 
+                    data-bs-toggle="collapse" 
+                    data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" 
+                    aria-expanded="false" 
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Collapsible Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    
+                    <!-- Center Navigation Links -->
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link scroll-link" href="#about" data-target="about">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link scroll-link" href="#services" data-target="services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link scroll-link" href="#blog" data-target="blog">Our Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link scroll-link" href="#faq" data-target="faq">Contact</a>
+                        </li>
+                    </ul>
+                    
+                </div>
+                
+                <!-- Right Side: 24 Hour Services Indicator -->
+                <div class="navbar-right-content d-flex align-items-center gap-2">
+                    <div class="navbar-indicator-dot pulsing-dot" aria-hidden="true"></div>
+                    <span class="navbar-indicator-text">24 Hour Services</span>
+                </div>
+                
+            </div>
+        </nav>
+        <!-- Navigation Bar End -->
+    </header>
+    <!-- HEADER & NAVIGATION END -->
+    <!-- ===================================== -->
+
+    <!-- ===================================== -->
+    <!-- MAIN CONTENT START -->
+    <!-- Primary page content container -->
+    <!-- ===================================== -->
+    <main id="main-content">
+
+        <!-- ===================================== -->
+        <!-- HERO SECTION START -->
+        <!-- Full-width hero with images, CTA, and trust signals -->
+        <!-- ===================================== -->
+        <section id="hero" class="hero-section">
+            <!-- Hero Main Container -->
+            <div class="hero-wrapper">
+                <div class="container-fluid">
+                    <div class="row g-0 align-items-center hero-content-row">
+                        
+                        <!-- Left Image: Plumber -->
+                        <div class="col-lg-3 d-none d-lg-flex hero-image-col">
+                            <img 
+                                src="assets/images/hero-worker-repairing.png" 
+                                alt="Professional plumber with tools" 
+                                class="hero-image hero-image-left img-fluid"
+                                loading="lazy"
+                            >
+                        </div>
+                        
+                        <!-- Center Content: Text & CTA -->
+                        <div class="col-12 col-lg-6 hero-content-col">
+                            <!-- Overline Text -->
+                            <div class="hero-overline">
+                                <span class="overline-text">Maintenances • Repairs • Improvements</span>
+                            </div>
+                            
+                            <!-- Main Heading -->
+                            <h1 class="hero-heading">
+                                Need improvement or repair your home?<br>
+                                <span class="text-primary-accent">we can help!</span>
+                            </h1>
+                            
+                            <!-- Trust Signals -->
+                            <div class="hero-trust-signals">
+                                <div class="trust-signal-item">
+                                    <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span class="trust-text">Free Quotes</span>
+                                </div>
+                                <div class="trust-signal-item">
+                                    <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span class="trust-text">100% Commitment-Free</span>
+                                </div>
+                            </div>
+                            
+                            <!-- CTA Button -->
+                            <div class="hero-cta">
+                                <button class="btn-primary-cta btn-call-now" aria-label="Call us now for a free quote">
+                                    <svg width="233" height="64" viewBox="0 0 233 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="233" height="64" rx="32" fill="#15B2F5"/>
+                                        <path d="M34.128 42.288C32.848 42.288 31.664 42.056 30.576 41.592C29.504 41.128 28.56 40.48 27.744 39.648C26.944 38.816 26.32 37.84 25.872 36.72C25.424 35.6 25.2 34.376 25.2 33.048C25.2 31.72 25.416 30.496 25.848 29.376C26.296 28.24 26.92 27.264 27.72 26.448C28.536 25.616 29.488 24.976 30.576 24.528C31.664 24.064 32.848 23.832 34.128 23.832C35.408 23.832 36.552 24.048 37.56 24.48C38.584 24.912 39.448 25.488 40.152 26.208C40.856 26.912 41.36 27.688 41.664 28.536L38.736 29.904C38.4 29.008 37.832 28.272 37.032 27.696C36.232 27.104 35.264 26.808 34.128 26.808C33.008 26.808 32.016 27.072 31.152 27.6C30.304 28.128 29.64 28.856 29.16 29.784C28.696 30.712 28.464 31.8 28.464 33.048C28.464 34.296 28.696 35.392 29.16 36.336C29.64 37.264 30.304 37.992 31.152 38.52C32.016 39.048 33.008 39.312 34.128 39.312C35.264 39.312 36.232 39.024 37.032 38.448C37.832 37.856 38.4 37.112 38.736 36.216L41.664 37.584C41.36 38.432 40.856 39.216 40.152 39.936C39.448 40.64 38.584 41.208 37.56 41.64C36.552 42.072 35.408 42.288 34.128 42.288ZM47.7756 42.288C46.8636 42.288 46.0716 42.136 45.3996 41.832C44.7276 41.528 44.2076 41.096 43.8396 40.536C43.4716 39.96 43.2876 39.296 43.2876 38.544C43.2876 37.824 43.4476 37.184 43.7676 36.624C44.0876 36.048 44.5836 35.568 45.2556 35.184C45.9276 34.8 46.7756 34.528 47.7996 34.368L52.0716 33.672V36.072L48.3996 36.696C47.7756 36.808 47.3116 37.008 47.0076 37.296C46.7036 37.584 46.5516 37.96 46.5516 38.424C46.5516 38.872 46.7196 39.232 47.0556 39.504C47.4076 39.76 47.8396 39.888 48.3516 39.888C49.0076 39.888 49.5836 39.752 50.0796 39.48C50.5916 39.192 50.9836 38.8 51.2556 38.304C51.5436 37.808 51.6876 37.264 51.6876 36.672V33.312C51.6876 32.752 51.4636 32.288 51.0156 31.92C50.5836 31.536 50.0076 31.344 49.2876 31.344C48.6156 31.344 48.0156 31.528 47.4876 31.896C46.9756 32.248 46.5996 32.72 46.3596 33.312L43.7916 32.064C44.0476 31.376 44.4476 30.784 44.9916 30.288C45.5516 29.776 46.2076 29.376 46.9596 29.088C47.7116 28.8 48.5276 28.656 49.4076 28.656C50.4796 28.656 51.4236 28.856 52.2396 29.256C53.0556 29.64 53.6876 30.184 54.1356 30.888C54.5996 31.576 54.8316 32.384 54.8316 33.312V42H51.8556V39.768L52.5276 39.72C52.1916 40.28 51.7916 40.752 51.3276 41.136C50.8636 41.504 50.3356 41.792 49.7436 42C49.1516 42.192 48.4956 42.288 47.7756 42.288ZM57.7374 42V23.832H60.8814V42H57.7374ZM63.7843 42V23.832H66.9283V42H63.7843ZM81.2488 42.288C79.8728 42.288 78.6488 42 77.5768 41.424C76.5208 40.848 75.6888 40.056 75.0808 39.048C74.4728 38.04 74.1688 36.896 74.1688 35.616V24.12H77.4328V35.448C77.4328 36.184 77.5928 36.848 77.9128 37.44C78.2488 38.032 78.7048 38.496 79.2808 38.832C79.8568 39.152 80.5128 39.312 81.2488 39.312C82.0008 39.312 82.6568 39.152 83.2168 38.832C83.7928 38.496 84.2408 38.032 84.5608 37.44C84.8968 36.848 85.0648 36.184 85.0648 35.448V24.12H88.3288V35.616C88.3288 36.896 88.0248 38.04 87.4168 39.048C86.8088 40.056 85.9688 40.848 84.8968 41.424C83.8408 42 82.6248 42.288 81.2488 42.288ZM96.2914 42.288C94.8994 42.288 93.6834 41.96 92.6434 41.304C91.6194 40.632 90.9154 39.728 90.5314 38.592L92.8834 37.464C93.2194 38.2 93.6834 38.776 94.2754 39.192C94.8834 39.608 95.5554 39.816 96.2914 39.816C96.8674 39.816 97.3234 39.688 97.6594 39.432C97.9954 39.176 98.1634 38.84 98.1634 38.424C98.1634 38.168 98.0914 37.96 97.9474 37.8C97.8194 37.624 97.6354 37.48 97.3954 37.368C97.1714 37.24 96.9234 37.136 96.6514 37.056L94.5154 36.456C93.4114 36.136 92.5714 35.648 91.9954 34.992C91.4354 34.336 91.1554 33.56 91.1554 32.664C91.1554 31.864 91.3554 31.168 91.7554 30.576C92.1714 29.968 92.7394 29.496 93.4594 29.16C94.1954 28.824 95.0354 28.656 95.9794 28.656C97.2114 28.656 98.2994 28.952 99.2434 29.544C100.187 30.136 100.859 30.968 101.259 32.04L98.8594 33.168C98.6354 32.576 98.2594 32.104 97.7314 31.752C97.2034 31.4 96.6114 31.224 95.9554 31.224C95.4274 31.224 95.0114 31.344 94.7074 31.584C94.4034 31.824 94.2514 32.136 94.2514 32.52C94.2514 32.76 94.3154 32.968 94.4434 33.144C94.5714 33.32 94.7474 33.464 94.9714 33.576C95.2114 33.688 95.4834 33.792 95.7874 33.888L97.8754 34.512C98.9474 34.832 99.7714 35.312 100.347 35.952C100.939 36.592 101.235 37.376 101.235 38.304C101.235 39.088 101.027 39.784 100.611 40.392C100.195 40.984 99.6194 41.448 98.8834 41.784C98.1474 42.12 97.2834 42.288 96.2914 42.288ZM108.181 42V24.12H110.725L120.565 37.368L119.245 37.632V24.12H122.509V42H119.941L110.245 28.656L111.445 28.392V42H108.181ZM132.09 42.288C130.81 42.288 129.642 41.992 128.586 41.4C127.546 40.808 126.714 40 126.09 38.976C125.482 37.952 125.178 36.784 125.178 35.472C125.178 34.16 125.482 32.992 126.09 31.968C126.714 30.944 127.546 30.136 128.586 29.544C129.626 28.952 130.794 28.656 132.09 28.656C133.37 28.656 134.53 28.952 135.57 29.544C136.61 30.136 137.434 30.944 138.042 31.968C138.666 32.976 138.978 34.144 138.978 35.472C138.978 36.784 138.666 37.952 138.042 38.976C137.418 40 136.586 40.808 135.546 41.4C134.506 41.992 133.354 42.288 132.09 42.288ZM132.09 39.408C132.794 39.408 133.41 39.24 133.938 38.904C134.482 38.568 134.906 38.104 135.21 37.512C135.53 36.904 135.69 36.224 135.69 35.472C135.69 34.704 135.53 34.032 135.21 33.456C134.906 32.864 134.482 32.4 133.938 32.064C133.41 31.712 132.794 31.536 132.09 31.536C131.37 31.536 130.738 31.712 130.194 32.064C129.65 32.4 129.218 32.864 128.898 33.456C128.594 34.032 128.442 34.704 128.442 35.472C128.442 36.224 128.594 36.904 128.898 37.512C129.218 38.104 129.65 38.568 130.194 38.904C130.738 39.24 131.37 39.408 132.09 39.408ZM144.416 42L139.928 28.944H143.24L146.528 38.856L145.376 38.832L148.88 28.944H151.664L155.144 38.832L153.992 38.856L157.28 28.944H160.592L156.104 42H153.296L149.744 31.656H150.8L147.2 42H144.416Z" fill="white"/>
+                                        <rect x="177" y="8" width="48" height="48" rx="24" fill="white"/>
+                                        <path d="M211 36.9201V39.9201C211.001 40.1986 210.944 40.4743 210.832 40.7294C210.721 40.9846 210.557 41.2137 210.352 41.402C210.147 41.5902 209.905 41.7336 209.641 41.8228C209.377 41.912 209.097 41.9452 208.82 41.9201C205.743 41.5857 202.787 40.5342 200.19 38.8501C197.774 37.3148 195.725 35.2663 194.19 32.8501C192.5 30.2413 191.448 27.2711 191.12 24.1801C191.095 23.9036 191.128 23.6249 191.216 23.3617C191.305 23.0986 191.448 22.8568 191.635 22.6517C191.822 22.4466 192.05 22.2828 192.304 22.1706C192.558 22.0584 192.832 22.0004 193.11 22.0001H196.11C196.595 21.9953 197.066 22.1672 197.434 22.4836C197.802 22.8001 198.042 23.2395 198.11 23.7201C198.237 24.6802 198.471 25.6228 198.81 26.5301C198.944 26.888 198.974 27.277 198.894 27.651C198.814 28.0249 198.629 28.3682 198.36 28.6401L197.09 29.9101C198.513 32.4136 200.586 34.4865 203.09 35.9101L204.36 34.6401C204.632 34.3712 204.975 34.1859 205.349 34.1062C205.723 34.0264 206.112 34.0556 206.47 34.1901C207.377 34.5286 208.32 34.7635 209.28 34.8901C209.766 34.9586 210.209 35.2033 210.526 35.5776C210.844 35.9519 211.012 36.4297 211 36.9201Z" fill="#15B2F5"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Image: HVAC/Repair Worker -->
+                        <div class="col-lg-3 d-none d-lg-flex hero-image-col">
+                            <img 
+                                src="assets/images/hero-worker-plumbing.png" 
+                                alt="HVAC technician with tools" 
+                                class="hero-image hero-image-right img-fluid"
+                                loading="lazy"
+                            >
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Floating Feature Bar - Below Hero -->
+            <div class="hero-features-bar">
+                <div class="container-fluid">
+                    <div class="row g-4 features-row">
+                        
+                        <!-- Feature 1: Satisfaction Guarantee -->
+                        <div class="col-12 col-sm-6 col-md-3 feature-item">
+                            <div class="feature-content">
+                               <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="48" height="48" rx="24" fill="#1F3584"/>
+<path d="M22.5752 14.9463C23.3586 14.151 24.6414 14.151 25.4248 14.9463L26.4681 16.0053C26.8477 16.3906 27.367 16.6058 27.9078 16.6017L29.3945 16.5906C30.5108 16.5822 31.4178 17.4892 31.4094 18.6055L31.3983 20.0922C31.3942 20.633 31.6094 21.1523 31.9947 21.5319L33.0537 22.5752C33.849 23.3586 33.849 24.6414 33.0537 25.4248L31.9947 26.4681C31.6094 26.8477 31.3942 27.367 31.3983 27.9078L31.4094 29.3945C31.4178 30.5108 30.5108 31.4178 29.3945 31.4094L27.9078 31.3983C27.367 31.3942 26.8477 31.6094 26.4681 31.9947L25.4248 33.0537C24.6414 33.849 23.3586 33.849 22.5752 33.0537L21.5319 31.9947C21.1523 31.6094 20.633 31.3942 20.0921 31.3983L18.6055 31.4094C17.4892 31.4178 16.5822 30.5108 16.5906 29.3945L16.6017 27.9078C16.6058 27.367 16.3906 26.8477 16.0053 26.4681L14.9463 25.4248C14.151 24.6414 14.151 23.3586 14.9463 22.5752L16.0053 21.5319C16.3906 21.1523 16.6058 20.633 16.6017 20.0922L16.5906 18.6055C16.5822 17.4892 17.4892 16.5822 18.6055 16.5906L20.0922 16.6017C20.633 16.6058 21.1523 16.3906 21.5319 16.0053L22.5752 14.9463Z" stroke="white" stroke-width="2"/>
+<path d="M28 22L23.625 26L21 24.1176" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                                <div class="feature-text">
+                                    <h4 class="feature-title">Satisfaction Guarantee</h4>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Feature 2: 24H Availability -->
+<div class="col-12 col-sm-6 col-md-3 feature-item">
+  <div class="feature-content">
+    <img
+      src="assets/icons/Icon-cl.png"
+      alt="24 hour availability"
+      class="feature-icon"
+      width="32"
+      height="32"
+      loading="lazy"
+      style="display:block;"
+    >
+    <div class="feature-text">
+      <h4 class="feature-title">24H Availability</h4>
+    </div>
+  </div>
+</div>
+
+                        
+                        <!-- Feature 3: Local US Professional -->
+                        <div class="col-12 col-sm-6 col-md-3 feature-item">
+                            <div class="feature-content">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="24" fill="#1F3584"/>
+                        <path d="M33 22C33 27.1225 28.1804 31.7095 25.595 33.8016C24.6535 34.5634 23.3464 34.5634 22.405 33.8016C19.8196 31.7095 15 27.1225 15 22C15 19.6131 15.9482 17.3239 17.636 15.636C19.3239 13.9482 21.6131 13 24 13C26.3869 13 28.6761 13.9482 30.364 15.636C32.0518 17.3239 33 19.6131 33 22Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M24 25C25.6569 25 27 23.6569 27 22C27 20.3431 25.6569 19 24 19C22.3431 19 21 20.3431 21 22C21 23.6569 22.3431 25 24 25Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+
+                                </svg>
+                                <div class="feature-text">
+                                    <h4 class="feature-title">Local US Professional</h4>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Feature 4: Flexible Appointments -->
+                        <div class="col-12 col-sm-6 col-md-3 feature-item">
+                            <div class="feature-content">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="48" height="48" rx="24" fill="#1F3584"/>
+<path d="M31 16H17C15.8954 16 15 16.8954 15 18V32C15 33.1046 15.8954 34 17 34H31C32.1046 34 33 33.1046 33 32V18C33 16.8954 32.1046 16 31 16Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 26L23.875 30L22 28.1176" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 14V18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 14V18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 22H33" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                                <div class="feature-text">
+                                    <h4 class="feature-title">Flexible Appointments</h4>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+        <!-- HERO SECTION END -->
+        <!-- ===================================== -->
+
+        <!-- ===================================== -->
+        <!-- ABOUT / INTRO SECTION START -->
+        <!-- Company introduction with features and contact box -->
+        <!-- ===================================== -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    
+                    <!-- Left Column: Text Content -->
+                    <div class="col-12 col-lg-6 about-text-col">
+                        
+                        <!-- Section Heading -->
+                        <h2 class="section-heading">
+                            Professional for your home services
+                        </h2>
+                        
+                        <!-- Section Description -->
+                        <p class="section-description">
+                            You need help for home care? We are home care professionals focused in the US region. We provide several services that support home services
+                        </p>
+                        
+                        <!-- Features Checklist -->
+<div class="about-checklist">
+  <div class="checkmark-item">
+    <img src="assets/icons/icon-check.svg" alt="" class="check-icon">
+    <span class="checkmark-text">Repair and Installation</span>
+  </div>
+  <div class="checkmark-item">
+    <img src="assets/icons/icon-check.svg" alt="" class="check-icon">
+    <span class="checkmark-text">Plumbing</span>
+  </div>
+  <div class="checkmark-item">
+    <img src="assets/icons/icon-check.svg" alt="" class="check-icon">
+    <span class="checkmark-text">Maintenance</span>
+  </div>
+  <div class="checkmark-item">
+    <img src="assets/icons/icon-check.svg" alt="" class="check-icon">
+    <span class="checkmark-text">Budget-friendly</span>
+  </div>
+  <div class="checkmark-item">
+    <img src="assets/icons/icon-check.svg" alt="" class="check-icon">
+    <span class="checkmark-text">Home Security Services</span>
+  </div>
+  <div class="checkmark-item">
+    <img src="assets/icons/icon-check.svg" alt="" class="check-icon">
+    <span class="checkmark-text">Eco-friendly solutions</span>
+  </div>
+</div>
+
+                        
+                        <!-- Contact Info Box -->
+                        <div class="about-contact-box">
+                            <div class="contact-box-content">
+                                <p class="contact-label">We already 24 hours fast services to help you. You can contact us at  (888) 617-5894</p>
+                               
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <!-- Right Column: Image -->
+                    <div class="col-12 col-lg-6 about-image-col">
+                        <div class="about-image-wrapper">
+                            <img 
+                                src="assets/images/about-workers.png" 
+                                alt="Professional workers on roof" 
+                                class="about-image img-fluid"
+                                loading="lazy"
+                            >
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        <!-- ABOUT SECTION END -->
+        <!-- ===================================== -->
+
+        <!-- ===================================== -->
+        <!-- SERVICES SECTION START -->
+        <!-- Service offerings in responsive grid -->
+        <!-- ===================================== -->
+        <section id="services" class="services-section">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="row mb-5 text-center">
+      <div class="col-12">
+        <h2 class="section-heading">Our Services</h2>
+        <p class="section-description services-subtitle">
+          You have problems with leaking pipes, broken tiles, lost keys or want to tidy up the trees around you, of course you need our help!
+        </p>
+      </div>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="row g-4">
+
+      <!-- Service Card 1 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-plumbing-filled.svg" alt="Plumbing Icon">
+          </div>
+          <h4 class="service-title">Plumbing services</h4>
+          <p class="service-desc"><em>Drain pipe leaking, pipe clogged, replace the pipe line</em></p>
+        </div>
+      </div>
+
+      <!-- Service Card 2 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-roof-filled.svg" alt="Roofing Icon">
+          </div>
+          <h4 class="service-title">Roofing repair</h4>
+          <p class="service-desc"><em>Roof leaks, tile replacement, roof cleaning and maintenance</em></p>
+        </div>
+      </div>
+
+      <!-- Service Card 3 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-wall-filled.svg" alt="Mold Icon">
+          </div>
+          <h4 class="service-title">Mold Removal</h4>
+          <p class="service-desc"><em>Removing and cleaning mildew, Restoration and Prevention</em></p>
+        </div>
+      </div>
+
+      <!-- Service Card 4 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-wood-tree-filled.svg" alt="Tree Icon">
+          </div>
+          <h4 class="service-title">Tree Trimming</h4>
+          <p class="service-desc"><em>Trimming and cleaning, Deadwood removal, Tree shaping</em></p>
+        </div>
+      </div>
+
+      <!-- Service Card 5 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-repair-filled.svg" alt="Appliance Icon">
+          </div>
+          <h4 class="service-title">Appliance Repair</h4>
+          <p class="service-desc"><em>repair of washing machines, refrigerators, Air conditioner, etc</em></p>
+        </div>
+      </div>
+
+      <!-- Service Card 6 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-bathroom-filled.svg" alt="Bathroom Icon">
+          </div>
+          <h4 class="service-title">Bathroom Remodeling</h4>
+          <p class="service-desc"><em>Design and Consulting, installation, Repairing, tile repair</em></p>
+        </div>
+      </div>
+
+      <!-- Service Card 7 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="assets/icons/icon-door-filled.svg" alt="Locksmith Icon">
+          </div>
+          <h4 class="service-title">Locksmith</h4>
+          <p class="service-desc"><em>Lock Installation and Repair, Duplication, Lock Rekeying</em></p>
+        </div>
+      </div>
+
+      <!-- CTA Card -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card cta-card">
+          <h4 class="cta-title">More service?</h4>
+          <p class="cta-text">You can tell us what you need and we can help!</p>
+          <a href="#contact" class="cta-button">Call Us Now</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+        <!-- SERVICES SECTION END -->
+        <!-- ===================================== -->
+
+       <section id="benefits" class="benefits-section">
+  <div class="container benefits-container">
+
+    <!-- Section Header -->
+    <div class="row align-items-start mb-5 benefits-header">
+      <div class="col-12 col-lg-6">
+        <h2 class="section-heading text-light">
+          Fast, Friendly, and<br>Satisfaction Guarantee
+        </h2>
+      </div>
+      <div class="col-12 col-lg-6">
+        <p class="section-description text-light-muted">
+          No matter how big or small your work is, whether it's for the interior or exterior of your home, we are ready to serve and help you solve your home problems.
+        </p>
+      </div>
+    </div>
+
+    <!-- Features Grid -->
+    <div class="row g-4">
+
+      <!-- Left Column -->
+      <div class="col-12 col-lg-6">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Replace with your SVG -->
+            <img src="assets/icons/icon-guarantee-filled.svg" alt="Guarantee Icon">
+          </div>
+          <div class="feature-content">
+            <h4 class="feature-title">Satisfaction Guarantee</h4>
+            <p class="feature-desc">
+              you don’t need to worry about scams or our performance results. our company has been verified and strives for optimal results
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="assets/icons/icon-local-filled.svg" alt="Location Icon">
+          </div>
+          <div class="feature-content">
+            <h4 class="feature-title">Local Professionals</h4>
+            <p class="feature-desc">
+              Our services cover the Nationwide, US area, including urban, suburban, and rural locations for both long and short term maintenance
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="assets/icons/icon-calendar-filled.svg" alt="Calendar Icon">
+          </div>
+          <div class="feature-content">
+            <h4 class="feature-title">Flexible Appointments</h4>
+            <p class="feature-desc">
+              We offer convenient appointment times that can accommodate your busy schedule, day or night, 7 days a week.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-12 col-lg-6">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="assets/icons/icon-quotes-filled.svg" alt="Quote Icon">
+          </div>
+          <div class="feature-content">
+            <h4 class="feature-title">Free Quotes</h4>
+            <p class="feature-desc">
+              Get personalized cost estimates without any obligation. Experience transparency and peace of mind as you explore our service.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="assets/icons/icon-24h-Filled.svg" alt="24h Icon">
+          </div>
+          <div class="feature-content">
+            <h4 class="feature-title">Fast 24–Hour Service</h4>
+            <p class="feature-desc">
+              need fast handling for repairs to drains, leaks or something else? Our experts are available anytime to help you solve the problem
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <img src="assets/icons/icon-commitment-filled.svg" alt="Chat Icon">
+          </div>
+          <div class="feature-content">
+            <h4 class="feature-title">100% Commitment–Free</h4>
+            <p class="feature-desc">
+              You are free to ask us about the problems you are facing. We offer a no–commitment approach to put your mind at ease.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+     <!-- ===================================== -->
+<!-- HOW HOMEPRO WORKS SECTION START -->
+<!-- ===================================== -->
+<section id="how-homepro-works" class="how-homepro-works-section py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+    <!-- Left Column: Image with Badge -->
+<div class="col-12 col-lg-5 how-homepro-image-col">
+  <div class="how-homepro-image-wrapper">
+    
+    <!-- 1. Background Room Image -->
+    <img 
+      src="assets/images/how-works-bg.png" 
+      alt="Home interior background" 
+      class="how-homepro-bg"
+      loading="lazy"
+    >
+    
+    <!-- 2. Foreground Worker (Transparent PNG popping out) -->
+    <img 
+      src="assets/images/how-works-worker.png" 
+      alt="Professional HomePro technician smiling" 
+      class="how-homepro-worker"
+      loading="lazy"
+    >
+    
+    <!-- 3. Overlapping Badge -->
+    <div class="how-homepro-badge">
+      <img 
+        src="assets/icons/icon-guarantee-check.svg" 
+        alt="Guarantee badge icon" 
+        class="badge-icon"
+      >
+    </div>
+    
+  </div>
+</div>
+
+      <!-- Right Column: Steps -->
+      <div class="col-12 col-lg-7 how-homepro-content-col">
+        <h2 class="section-heading fw-bold mb-5" style="color: #111827; font-size: 2.75rem;">How HomePro<br>works?</h2>
+
+        <div class="steps-wrapper d-flex flex-column gap-5">
+            
+          <!-- Step 1 -->
+          <div class="row align-items-start step-item">
+            <div class="col-auto pe-3 pe-md-4">
+              <div class="step-number fw-bold" style="color: #9CA3AF; font-size: 3.5rem; line-height: 0.85;">1.</div>
+            </div>
+            <div class="col-12 col-sm-4 mb-2 mb-sm-0">
+              <h3 class="step-title fw-bold" style="color: #111827; font-size: 1.25rem;">Call us<br>anytime 24/7</h3>
+            </div>
+            <div class="col-12 col-sm">
+              <p class="step-description text-muted mb-0" style="line-height: 1.6; font-size: 1rem;">
+                You can contact us directly, we will quickly put you in touch with our home care professionals who are ready anytime
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="row align-items-start step-item">
+            <div class="col-auto pe-3 pe-md-4">
+              <div class="step-number fw-bold" style="color: #9CA3AF; font-size: 3.5rem; line-height: 0.85;">2.</div>
+            </div>
+            <div class="col-12 col-sm-4 mb-2 mb-sm-0">
+              <h3 class="step-title fw-bold" style="color: #111827; font-size: 1.25rem;">Schedule<br>Service</h3>
+            </div>
+            <div class="col-12 col-sm">
+              <p class="step-description text-muted mb-0" style="line-height: 1.6; font-size: 1rem;">
+                After connecting your call, our home care experts will answer your questions and provide flexible appointment times
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="row align-items-start step-item">
+            <div class="col-auto pe-3 pe-md-4">
+              <div class="step-number fw-bold" style="color: #9CA3AF; font-size: 3.5rem; line-height: 0.85;">3.</div>
+            </div>
+            <div class="col-12 col-sm-4 mb-2 mb-sm-0">
+              <h3 class="step-title fw-bold" style="color: #111827; font-size: 1.25rem;">Your request<br>is completed</h3>
+            </div>
+            <div class="col-12 col-sm">
+              <p class="step-description text-muted mb-0" style="line-height: 1.6; font-size: 1rem;">
+                Once your technician arrives, he will diagnose the problem and provide an estimate. If you decide to continue, the technician will get to work
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- HOW HOMEPRO WORKS SECTION END -->
+<!-- ===================================== -->
+<!-- HOW HOMEPRO WORKS SECTION END -->
+<!-- ===================================== -->
+
+<!-- ===================================== -->
+<!-- TESTIMONIALS SECTION START -->
+<!-- ===================================== -->
+<section id="testimonials" class="testimonials-section">
+  <div class="container text-center">
+
+    <!-- Section Header -->
+    <h2 class="section-heading mb-4">
+      Here our original reviews<br>
+      from trusted platform
+    </h2>
+
+    <!-- Trustpilot Logo -->
+    <div class="testimonials-trustpilot mb-4">
+      <img 
+        src="assets/images/review-logo.png" 
+        alt="Trustpilot logo" 
+        class="trustpilot-logo"
+      >
+    </div>
+
+    <!-- Testimonials Carousel -->
+    <div id="testimonials-carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+      <div class="carousel-inner">
+
+        <!-- Review 1 -->
+        <div class="carousel-item active">
+          <div class="testimonial-card mx-auto">
+            <p class="testimonial-quote">
+              Roof repairs can be a real headache, but HomePro makes it easy! Their roofing team turned my leaky roof into a stockade. With their craftsmanship and the best materials, my house is now ready to weather any storm.
+            </p>
+            <div class="testimonial-author d-flex align-items-center justify-content-center gap-3 mt-4">
+              <img src="assets/images/reviw.png" alt="Kende Attila" class="testimonial-avatar">
+              <div class="testimonial-author-info text-start">
+                <h4 class="testimonial-name mb-1">Kende Attila</h4>
+                <div class="testimonial-stars">
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#D9D9D9"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="carousel-item">
+          <div class="testimonial-card mx-auto">
+            <p class="testimonial-quote">
+              The team was punctual and professional. They explained everything clearly and finished ahead of schedule. I’m very satisfied with the results!
+            </p>
+            <div class="testimonial-author d-flex align-items-center justify-content-center gap-3 mt-4">
+              <img src="assets/images/reviw.png" alt="Sarah Johnson" class="testimonial-avatar">
+              <div class="testimonial-author-info text-start">
+                <h4 class="testimonial-name mb-1">Sarah Johnson</h4>
+                <div class="testimonial-stars">
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                  <svg class="star-small" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2L15.09 10.26H24L17.55 15.73L20.09 24L12 18.54L3.91 24L6.45 15.73L0 10.26H8.91L12 2Z"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev testimonials-prev" type="button" data-bs-target="#testimonials-carousel" data-bs-slide="prev">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15 19L8 12L15 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="carousel-control-next testimonials-next" type="button" data-bs-target="#testimonials-carousel" data-bs-slide="next">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 19L16 12L9 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <!-- Indicators -->
+      <div class="carousel-indicators testimonials-indicators">
+        <button type="button" data-bs-target="#testimonials-carousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#testimonials-carousel" data-bs-slide-to="1"></button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- TESTIMONIALS SECTION END -->
+<!-- ===================================== -->
+
+
+
+        <!-- ===================================== -->
+        <!-- BLOG SECTION START -->
+        <!-- Latest articles and insights in card layout -->
+        <!-- ===================================== -->
+       <!-- ===================================== -->
+<!-- BLOG SECTION START -->
+<!-- ===================================== -->
+<section id="blog" class="blog-section">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="row mb-5 text-center">
+      <div class="col-12">
+        <h2 class="section-heading">Explore Insights in Our Blog</h2>
+        <p class="section-description">
+          Find lots of insights and information on our blog. Explore, learn, and get inspired today.
+        </p>
+      </div>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="row g-4">
+
+      <!-- Blog Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-card">
+          <div class="blog-card-image">
+            <img 
+              src="assets/images/blog-thumbnail-01.png" 
+              alt="Understanding Smart Home Systems & Maintenance" 
+              class="img-fluid"
+              loading="lazy"
+            >
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-date">19 Jan 2023</div>
+            <h3 class="blog-card-title">Understanding Smart Home Systems & Maintenance</h3>
+            <p class="blog-card-description">
+              Discover the ultimate guide to troubleshooting common smart home issues in our latest blog post. From connectivity problems to device malfunctions...
+            </p>
+            <div class="blog-card-tags">
+              <span class="blog-tag">Plumbing</span>
+              <span class="blog-tag">Architecture</span>
+              <span class="blog-tag">Maintenance</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Blog Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-card">
+          <div class="blog-card-image">
+            <img 
+              src="assets/images/blog-thumbnail-02.png" 
+              alt="The Ultimate Guide to Home Repairs and Renovations" 
+              class="img-fluid"
+              loading="lazy"
+            >
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-date">19 Jan 2023</div>
+            <h3 class="blog-card-title">The Ultimate Guide to Home Repairs and Renovations</h3>
+            <p class="blog-card-description">
+              Discover the ultimate guide to troubleshooting common smart home issues in our latest blog post. From connectivity problems to device malfunctions...
+            </p>
+            <div class="blog-card-tags">
+              <span class="blog-tag">Plumbing</span>
+              <span class="blog-tag">Architecture</span>
+              <span class="blog-tag">Maintenance</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Blog Card 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="blog-card">
+          <div class="blog-card-image">
+            <img 
+              src="assets/images/blog-thumbnail-03.png" 
+              alt="Painting Techniques for a Kitchen Refresh" 
+              class="img-fluid"
+              loading="lazy"
+            >
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-date">19 Jan 2023</div>
+            <h3 class="blog-card-title">Painting Techniques for a Kitchen Refresh</h3>
+            <p class="blog-card-description">
+              Discover the ultimate guide to troubleshooting common smart home issues in our latest blog post. From connectivity problems to device malfunctions...
+            </p>
+            <div class="blog-card-tags">
+              <span class="blog-tag">Plumbing</span>
+              <span class="blog-tag">Architecture</span>
+              <span class="blog-tag">Maintenance</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <!-- View More Link -->
+    <div class="row mt-5 text-center">
+      <div class="col-12">
+        <a href="#" class="view-more-link">
+          <span>View More</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- BLOG SECTION END -->
+<!-- ===================================== -->
+>
+        <!-- BLOG SECTION END -->
+        <!-- ===================================== -->
+
+        <!-- ===================================== -->
+        <!-- FAQ SECTION START -->
+        <!-- Frequently asked questions with accordion -->
+        <!-- ===================================== -->
+       <!-- ===================================== -->
+<!-- FAQ SECTION START -->
+<!-- ===================================== -->
+<section id="faq" class="faq-section">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Left Sidebar -->
+      <div class="col-12 col-lg-4 faq-sidebar">
+        <div class="faq-info-box">
+          <h2 class="faq-sidebar-title">Frequently Asked Questions</h2>
+          <p class="faq-sidebar-description">
+            Still need help? <a href="#" class="faq-help-link">Get Help Now</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: Accordion -->
+      <div class="col-12 col-lg-8 faq-accordion-col">
+        <div class="accordion faq-accordion" id="faqAccordion">
+
+          <!-- FAQ Item 1 -->
+          <div class="accordion-item faq-accordion-item">
+            <h3 class="accordion-header faq-accordion-header">
+              <button 
+                class="accordion-button faq-accordion-button" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapse1" 
+                aria-expanded="true" 
+                aria-controls="faqCollapse1"
+              >
+                What is HomePro?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapse1" 
+              class="accordion-collapse collapse show" 
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body faq-accordion-body">
+                HomePro is a home care platform that connects homeowners with professional service providers offering a wide range of home services, including repairs, maintenance, cleaning, and more.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="accordion-item faq-accordion-item">
+            <h3 class="accordion-header faq-accordion-header">
+              <button 
+                class="accordion-button faq-accordion-button collapsed" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapse2" 
+                aria-expanded="false" 
+                aria-controls="faqCollapse2"
+              >
+                Are the service providers on HomePro reliable and qualified?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapse2" 
+              class="accordion-collapse collapse" 
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body faq-accordion-body">
+                All service providers on HomePro are thoroughly vetted and qualified professionals. We ensure they meet high standards of reliability, expertise, and customer satisfaction.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="accordion-item faq-accordion-item">
+            <h3 class="accordion-header faq-accordion-header">
+              <button 
+                class="accordion-button faq-accordion-button collapsed" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapse3" 
+                aria-expanded="false" 
+                aria-controls="faqCollapse3"
+              >
+                What if I have an issue or complaint about a service provider?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapse3" 
+              class="accordion-collapse collapse" 
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body faq-accordion-body">
+                If you experience any issues, you can report them directly through the HomePro platform. Our support team will review your complaint and work to resolve it promptly.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="accordion-item faq-accordion-item">
+            <h3 class="accordion-header faq-accordion-header">
+              <button 
+                class="accordion-button faq-accordion-button collapsed" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapse4" 
+                aria-expanded="false" 
+                aria-controls="faqCollapse4"
+              >
+                How are payments handled on HomePro?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapse4" 
+              class="accordion-collapse collapse" 
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body faq-accordion-body">
+                Payments are securely processed through the HomePro platform. You can pay using major credit cards or other supported payment methods, ensuring convenience and safety.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="accordion-item faq-accordion-item">
+            <h3 class="accordion-header faq-accordion-header">
+              <button 
+                class="accordion-button faq-accordion-button collapsed" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapse5" 
+                aria-expanded="false" 
+                aria-controls="faqCollapse5"
+              >
+                How do I leave a review for a service provider?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapse5" 
+              class="accordion-collapse collapse" 
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body faq-accordion-body">
+                After your service is completed, you’ll receive a prompt to leave a review. Share your experience and rate the provider to help others make informed decisions.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FAQ SECTION END -->
+<!-- ===================================== -->
+
+        <!-- FAQ SECTION END -->
+        <!-- ===================================== -->
+
+        <!-- ===================================== -->
+        <!-- FINAL CTA SECTION START -->
+        <!-- Strong call-to-action before footer -->
+        <!-- ===================================== -->
+       <!-- ===================================== -->
+<!-- FINAL CTA + FOOTER (UPDATED TO MATCH SCREENSHOT) -->
+<!-- ===================================== -->
+<!-- ===================================== -->
+<!-- FINAL CTA SECTION START -->
+<!-- ===================================== -->
+<section id="final-cta" class="final-cta-section">
+  <div class="container">
+    <div class="row align-items-center final-cta-row">
+
+      <!-- Left Column: Text & CTA -->
+      <div class="col-12 col-lg-6 final-cta-content">
+        <h2 class="final-cta-heading">
+          Already to improve<br>or repair your home?<br>Let’s Talk!
+        </h2>
+
+        <!-- Checklist -->
+        <div class="final-cta-checklist">
+          <div class="checkmark-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15B2F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="check-icon">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span class="checkmark-text">Free Quotes</span>
+          </div>
+          <div class="checkmark-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15B2F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="check-icon">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span class="checkmark-text">100% Commitment-Free</span>
+          </div>
+        </div>
+
+        <!-- CTA Button -->
+        <a href="tel:+18886175894" class="btn btn-primary-pill mt-3">
+          Call Us Now 
+          <div class="btn-icon-wrapper">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#15B2F5" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+        </a>
+      </div>
+
+      <!-- Right Column: Image -->
+      <div class="col-12 col-lg-6 final-cta-image-col">
+        <img
+          src="assets/images/banner.png"
+          alt="HomePro Technician"
+          class="final-cta-image img-fluid"
+          loading="lazy"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FINAL CTA SECTION END -->
+<!-- ===================================== -->
+
+
+<!-- ===================================== -->
+<!-- FOOTER SECTION START -->
+<!-- ===================================== -->
+<footer class="footer-section">
+  
+  <!-- Newsletter Bar -->
+  <div class="footer-newsletter">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <div class="col-12 col-lg-6 newsletter-text">
+          <h3 class="newsletter-title">Stay Connected with Our Newsletter</h3>
+          <p class="newsletter-description">Subscribe to our newsletter to get more news, promo, or news services</p>
+        </div>
+
+        <div class="col-12 col-lg-6 newsletter-form-col">
+          <form class="newsletter-form">
+            <div class="newsletter-input-wrapper">
+              <input type="email" class="newsletter-input" placeholder="Enter email address" required>
+              <button type="submit" class="btn btn-subscribe">Subscribe</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="container">
+    <div class="footer-divider"></div>
+  </div>
+
+  <!-- Main Footer -->
+  <div class="footer-main">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Column 1: Brand -->
+        <div class="col-12 col-lg-6 footer-brand-col">
+          <a href="#" class="footer-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L2 12h3v8h14v-8h3L12 3zm0 2.83l7 7V20H5v-7.17l7-7z"/>
+            </svg>
+            HomePro
+          </a>
+          <p class="footer-description mt-3">
+            Home Pro is your premier destination for top-notch<br>smart home service and repair.
+          </p>
+          
+          <!-- Social Icons -->
+          <div class="footer-social mt-4" style="display:flex; gap:12px; align-items:center;">
+            <a href="#" class="footer-social-link" aria-label="YouTube">
+                <img src="assets/icons/icon-youtube.svg" alt="YouTube" width="20" height="20" style="display:block;">
+            </a>
+
+            <a href="#" class="footer-social-link" aria-label="Instagram">
+                <img src="assets/icons/icon-instagram.svg" alt="Instagram" width="20" height="20" style="display:block;">
+            </a>
+
+            <a href="#" class="footer-social-link" aria-label="Facebook">
+                <img src="assets/icons/icon-facebook.svg" alt="Facebook" width="20" height="20" style="display:block;">
+            </a>
+
+            <a href="#" class="footer-social-link" aria-label="Twitter">
+                <img src="assets/icons/icon-twitter.svg" alt="Twitter" width="20" height="20" style="display:block;">
+            </a>
+
+            <a href="mailto:support@homepro.com" class="footer-social-link" aria-label="Email">
+                <img src="assets/icons/icon-mail.svg" alt="Email" width="20" height="20" style="display:block;">
+            </a>
+            </div>
+
+        </div>
+
+        <!-- Column 2: Company -->
+        <div class="col-6 col-lg-3 footer-col">
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Our Blog</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Legal -->
+        <div class="col-6 col-lg-3 footer-col">
+          <h4 class="footer-col-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">License</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright Bar -->
+  <div class="footer-copyright">
+    <p class="mb-0">©2023 HomePro . All rights reserved</p>
+  </div>
+
+</footer>
+<!-- FOOTER SECTION END -->
+<!-- ===================================== -->
+<!-- FOOTER END -->
+<!-- ===================================== -->
+
+    <!-- FOOTER END -->
+    <!-- ===================================== -->
+
+    <!-- Bootstrap 5 JS Bundle from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
