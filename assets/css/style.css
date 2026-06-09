@@ -121,7 +121,7 @@ a {
 }
 
 a:hover {
-    color: darken(var(--primary-accent), 10%);
+    color: #0088DD;
     text-decoration: none;
 }
 
@@ -449,7 +449,6 @@ section {
 /* PLACEHOLDER SECTIONS */
 /* ======================================== */
 
-/* Placeholder styling for empty sections - Remove after content is added */
 .hero-section,
 .about-section,
 .services-section,
@@ -533,7 +532,7 @@ section {
 }
 
 /* ========================= */
-/* HERO TEXT + CTA (updated to match screenshot) */
+/* HERO TEXT + CTA */
 /* ========================= */
 
 :root{
@@ -557,7 +556,7 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  text-align: center; /* center text to match screenshot */
+  text-align: center;
 }
 
 /* Overline */
@@ -567,10 +566,20 @@ section {
 }
 .overline-text {
   font-size: 0.95rem;
-  font-weight: 700;
-  color: rgba(255,255,255,0.95);
-  letter-spacing: 0.6px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  letter-spacing: 0.2px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.overline-separator {
+  margin: 0 1.25rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.4rem;
+  line-height: 1;
   display: inline-block;
+  transform: translateY(-1px);
 }
 
 /* Heading */
@@ -612,7 +621,7 @@ section {
   flex-shrink: 0;
 }
 
-/* CTA button — pill, gradient, icon, shadow */
+/* CTA button */
 .btn-hero-cta {
   display: inline-flex;
   align-items: center;
@@ -630,7 +639,6 @@ section {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* icon inside button */
 .btn-hero-icon {
   width: 18px;
   height: 18px;
@@ -639,13 +647,11 @@ section {
   opacity: 0.98;
 }
 
-/* button text */
 .btn-hero-text {
   display: inline-block;
   line-height: 1;
 }
 
-/* hover/focus states */
 .btn-hero-cta:hover,
 .btn-hero-cta:focus {
   transform: translateY(-3px);
@@ -654,7 +660,7 @@ section {
   outline: none;
 }
 
-/* small-screen adjustments */
+/* Small screen adjustments */
 @media (max-width: 992px) {
   .hero-heading { font-size: 1.9rem; }
   .overline-text { font-size: 0.9rem; }
@@ -667,45 +673,38 @@ section {
   .btn-hero-cta { padding: 10px 16px; font-size: 0.95rem; }
 }
 
-/* animation helper */
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(18px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
-
 .about-image-wrapper {
   position: relative;
   width: 100%;
-  max-width: 712px; /* matches Figma width */
-  aspect-ratio: 712 / 700; /* keeps proportions */
+  max-width: 712px;
+  aspect-ratio: 712 / 700;
   margin: 0 auto;
-  overflow: hidden; /* ensures no overflow */
+  overflow: hidden;
 }
 
 .about-image {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* maintains image quality */
+  object-fit: cover;
   display: block;
-
-  /* Clip-path polygon for house roof shape */
   clip-path: polygon(
-    0% 100%,   /* bottom-left */
-    0% 40%,    /* left wall up */
-    50% 0%,    /* roof peak center */
-    100% 40%,  /* right wall slope */
-    100% 100%  /* bottom-right */
+    0% 100%,
+    0% 40%,
+    50% 0%,
+    100% 40%,
+    100% 100%
   );
-
   transition: clip-path 0.3s ease, transform 0.3s ease;
 }
 
-/* Optional hover effect */
 .about-image:hover {
-  transform: scale(1.03); /* subtle zoom */
+  transform: scale(1.03);
 }
-
 
 @media (max-width: 768px) {
     .hero-section {
@@ -889,21 +888,8 @@ section {
 
 /* Contact Info Box */
 .about-contact-box {
-  background-color: #00AEEF; /* bright sky blue */
-  color: #ffffff; /* force white text */
-  border-radius: 12px;
-  padding: 20px;
-  text-align: center;
-  font-size: 16px;
-  line-height: 1.5;
-  margin-top: var(--space-lg);
-  border: none;
-}
-
-/* Contact Info Box */
-.about-contact-box {
-  background-color: #00AEEF; /* bright sky blue */
-  color: #ffffff; /* default text color inside box */
+  background-color: #00AEEF;
+  color: #ffffff;
   border-radius: 12px;
   padding: 20px;
   text-align: center;
@@ -923,7 +909,7 @@ section {
 
 /* Override muted text color */
 .about-contact-box .contact-label {
-  color: #ffffff !important; /* force white text */
+  color: #ffffff !important;
   font-weight: 600;
   text-transform: none;
   letter-spacing: normal;
@@ -953,28 +939,6 @@ section {
     font-weight: 700;
     color: var(--primary-accent);
 }
-
-/* Image Styling */
-.about-image-wrapper {
-  position: relative;
-  overflow: hidden;
-  border-radius: var(--border-radius-lg);
-  box-shadow: var(--shadow-xl);
-  clip-path: polygon(50% 0%, 100% 30%, 100% 100%, 0% 100%, 0% 30%); /* house shape */
-}
-
-.about-image {
-  width: 100%;
-  height: auto;
-  display: block;
-  transition: transform var(--transition-base);
-  object-fit: cover; /* keeps proportions consistent */
-}
-
-.about-image-wrapper:hover .about-image {
-  transform: scale(1.05);
-}
-
 
 /* About Responsive Design */
 @media (max-width: 992px) {
@@ -1059,9 +1023,9 @@ section {
     }
 }
 
-/* ======================================== */
-/* SERVICES SECTION */
-/* ======================================== */
+/* ==========================================================================
+   SERVICES SECTION
+   ========================================================================== */
 
 .services-section {
   padding: 80px 0;
@@ -1079,163 +1043,182 @@ section {
 .services-subtitle {
   font-size: 16px;
   color: #555;
-  max-width: 700px;
-  margin: 0 auto 40px;
+  max-width: 630px;
+  margin: 0 auto 48px;
   line-height: 1.6;
   text-align: center;
 }
 
-/* Grid Cards */
+/* Service Item Grid Layout */
 .service-card {
-  background: #fff;
+  background: transparent;
   border: none;
-  border-radius: 12px;
   text-align: left;
-  padding: 24px;
-  transition: all 0.3s ease;
-}
-
-.service-card:hover {
-  transform: translateY(-6px);
-}
-
-/* Icon Box */
-.service-icon {
-  width: 48px;
-  height: 48px;
-  background-color: #0E1A4F;
-  border-radius: 12px;
+  padding: 12px;
+  height: 100%;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
-.service-icon img {
-  width: 24px;
-  height: 24px;
-  filter: brightness(0) invert(1);
+/* Icon Box – Consolidated & Specific Figma Dimensions */
+.services-section .service-card .service-icon {
+  width: 64px !important;
+  height: 64px !important;
+  background-color: #0E1A4F !important;
+  border-radius: 16px !important; /* Perfect rounded corners */
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-bottom: 24px !important;
+  flex-shrink: 0 !important;
 }
 
-/* Text */
+/* Icon Image Inside the 64px Container */
+.services-section .service-card .service-icon img {
+  width: 32px !important;
+  height: 32px !important;
+  filter: brightness(0) invert(1) !important;
+  object-fit: contain !important;
+}
+
+/* Typography Hierarchy */
 .service-title {
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   color: #0E1A4F;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
+  line-height: 1.3;
 }
 
 .service-desc {
-  font-size: 15px;
-  color: #555;
+  font-size: 14px;
+  color: #64748b;
   line-height: 1.5;
+  margin: 0;
+  font-style: normal;
 }
 
-/* CTA Card */
+/* ==========================================================================
+   CTA CARD (More Services)
+   ========================================================================== */
 .cta-card {
   background-color: #15B2F5;
   color: #fff;
-  border-radius: 16px;
+  border-radius: 24px;
   text-align: center;
-  padding: 40px 20px;
+  padding: 32px 24px;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+  height: 100%;
 }
 
 .cta-title {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
-  margin-bottom: 10px;
+  color: #ffffff;
+  margin-bottom: 8px;
 }
 
 .cta-text {
-  font-size: 15px;
-  margin-bottom: 20px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 24px;
+  line-height: 1.4;
 }
 
 .cta-button {
   display: inline-block;
-  background: #fff;
+  background: #ffffff;
   color: #15B2F5;
-  font-weight: 600;
-  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 12px 32px;
   border-radius: 30px;
   text-decoration: none;
-  transition: background 0.3s ease;
+  transition: background 0.2s ease, transform 0.2s ease;
+  width: 85%;
 }
 
 .cta-button:hover {
-  background: #e6f7ff;
+  background: #f0f9ff;
+  color: #15B2F5;
+  transform: translateY(-1px);
 }
 
-/* Responsive */
+/* ==========================================================================
+   Responsive Viewport Adaptations
+   ========================================================================== */
 @media (max-width: 992px) {
   .services-section {
     padding: 60px 0;
   }
-  .service-card {
-    padding: 20px;
-  }
 }
-
-@media (max-width: 768px) {
-  .service-icon {
-    width: 56px;
-    height: 56px;
-  }
-  .service-icon img {
-    width: 28px;
-    height: 28px;
-  }
-  .service-title {
-    font-size: 1.1rem;
-  }
-}
-
-/* ======================================== */
-/* BENEFITS / FEATURES SECTION */
-/* ======================================== */
+/* ==========================================================================
+   BENEFITS / FEATURES SECTION (UPDATED TO MATCH FIGMA SCREENSHOT)
+   ========================================================================== */
 
 .benefits-section {
+  width: 95% !important; /* Provides responsive outer margin on viewports */
+  max-width: 1440px !important; /* Expanded to match the 1440px Figma layout in screenshot */
+  margin: 32px auto 0 !important;
   background-color: #0E1A4F;
-  padding: 80px 0;
+  border-radius: 24px; /* Smooth rounded corners for the outer card container */
+  padding: 64px 80px !important; /* Proportional interior padding */
   color: #fff;
+  /* Maintains those decorative corner notches on the left and right edges */
+  clip-path: polygon(0 0, 100% 0, 100% 16%, 98.5% 21%, 98.5% 80%, 100% 85%, 100% 100%, 0 100%, 0 85%, 1.5% 80%, 1.5% 21%, 0 16%);
 }
 
-.section-heading.text-light {
-  font-size: 32px;
-  font-weight: 700;
-  color: #fff;
-  margin-bottom: 16px;
+/* Force Left Alignment for Heading & Description */
+.benefits-section .section-heading.text-light {
+  font-size: clamp(28px, 3.2vw, 38px);
+  font-weight: 800;
+  color: #fff !important;
+  text-align: left !important;
+  margin-bottom: 0;
+  line-height: 1.15;
 }
 
-.section-description.text-light-muted {
-  font-size: 16px;
-  color: rgba(255, 255, 255, 0.7);
+.benefits-section .section-description.text-light-muted {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7) !important;
   line-height: 1.6;
+  text-align: left !important;
+  margin-bottom: 0;
 }
 
-/* Feature Items */
+/* The Missing Horizontal Divider Line */
+.benefits-divider {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2); /* Clean, visible separation line */
+  margin-top: 32px;
+  opacity: 1;
+}
+
+/* Feature Grid Items */
 .feature-item {
   display: flex;
   align-items: flex-start;
-  gap: 16px;
+  gap: 20px;
   margin-bottom: 32px;
 }
 
-.feature-icon {
+/* Circular Icon Containers (Changed from 12px to 50%) */
+.benefits-section .feature-icon {
   width: 56px;
   height: 56px;
   background-color: #1F3584;
-  border-radius: 12px;
+  border-radius: 50% !important; /* Forces perfect circle shape as shown in screenshot */
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
 
-.feature-icon img {
+.benefits-section .feature-icon img {
   width: 28px;
   height: 28px;
   filter: brightness(0) invert(1);
@@ -1246,36 +1229,30 @@ section {
 }
 
 .feature-title {
-  font-size: 17px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 800;
   color: #fff;
   margin-bottom: 6px;
 }
 
 .feature-desc {
-  font-size: 15px;
-  color: rgba(255, 255, 255, 0.7);
-  line-height: 1.5;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.6;
 }
 
-/* Responsive */
-@media (max-width: 992px) {
-  .feature-item {
-    margin-bottom: 24px;
+/* Responsive Viewport Optimizations */
+@media (max-width: 991.98px) {
+  .benefits-section {
+    width: 100% !important;
+    border-radius: 0;
+    clip-path: none !important; /* Removes complex clip-path on smaller mobile displays */
+    padding: 48px 24px !important;
   }
-}
 
-@media (max-width: 576px) {
-  .feature-icon {
-    width: 48px;
-    height: 48px;
-  }
-  .feature-icon img {
-    width: 37px;
-    height: 37px;
-  }
-  .feature-title {
-    font-size: 1rem;
+  .benefits-section .section-heading.text-light,
+  .benefits-section .section-description.text-light-muted {
+    text-align: center !important; /* Reverts to centered columns on mobile */
   }
 }
 /* ======================================== */
@@ -1285,64 +1262,56 @@ section {
 .how-homepro-works-section {
   background-color: #fff;
   padding: 100px 0;
-  overflow: hidden; /* Prevents horizontal scroll if worker overlaps screen edge on mobile */
+  overflow: hidden;
 }
 
-/* Image Wrapper */
 .how-homepro-image-wrapper {
   position: relative;
   z-index: 1;
-  width: 85%; /* Leaves room for the badge to hang off the right side */
-  margin: 0 auto; 
+  width: 85%;
+  margin: 0 auto;
 }
 
-/* 1. Background Room */
 .how-homepro-bg {
   width: 100%;
   height: auto;
   display: block;
-  /* Applies the unique curve ONLY to the background */
   border-radius: 24px 140px 24px 24px;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
 }
 
-/* 2. Worker Overlap */
 .how-homepro-worker {
   position: absolute;
-  bottom: 0; /* Locks him to the bottom edge of the background */
-  left: -12%; /* Pulls his elbow outside the left edge */
-  width: 125%; /* Scales him up so his hat pops out the top */
-  max-width: none; /* Prevents Bootstrap from restricting his size */
+  bottom: 0;
+  left: -12%;
+  width: 125%;
+  max-width: none;
   height: auto;
   z-index: 2;
-  pointer-events: none; /* Ensures user can't accidentally drag him */
+  pointer-events: none;
 }
 
-/* 3. Floating Badge */
 .how-homepro-badge {
   position: absolute;
-  top: 45%; 
-  right: -15%; /* Pulls the badge outside the right edge */
+  top: 45%;
+  right: -15%;
   transform: translateY(-50%);
   z-index: 3;
 }
 
 .badge-icon {
-  width: 125px; /* Sized accurately to the design */
+  width: 125px;
   height: 125px;
-  /* Adds the soft cyan glowing drop-shadow */
   filter: drop-shadow(0 15px 25px rgba(21, 178, 245, 0.4));
 }
 
-/* Content Column (Unchanged, provided for completeness) */
 .how-homepro-content-col {
   padding-left: 40px;
 }
 
-/* Responsive Adjustments */
 @media (max-width: 992px) {
   .how-homepro-image-wrapper {
-    width: 75%; /* Shrinks wrapper to fit overlapping elements on small screens */
+    width: 75%;
     margin-bottom: 50px;
   }
   
@@ -1351,7 +1320,7 @@ section {
   }
 
   .how-homepro-bg {
-    border-radius: 20px 80px 20px 20px; 
+    border-radius: 20px 80px 20px 20px;
   }
   
   .badge-icon {
@@ -1364,20 +1333,17 @@ section {
     left: -10%;
   }
 }
-/* ======================================== */
-/* TESTIMONIALS SECTION */
-/* ======================================== */
+
 /* ======================================== */
 /* TESTIMONIALS SECTION */
 /* ======================================== */
 
 .testimonials-section {
-  background-color: #f9fafc; /* light section background */
+  background-color: #f9fafc;
   padding: 100px 0;
   text-align: center;
 }
 
-/* Heading */
 .section-heading {
   font-size: 2rem;
   font-weight: 700;
@@ -1386,7 +1352,6 @@ section {
   margin-bottom: 40px;
 }
 
-/* Trustpilot Logo */
 .testimonials-trustpilot {
   display: flex;
   align-items: center;
@@ -1400,15 +1365,13 @@ section {
   height: auto;
 }
 
-/* Carousel Inner and Items */
 .carousel-inner,
 .carousel-item {
-  background-color: transparent !important; /* fixes black background */
+  background-color: transparent !important;
 }
 
-/* Testimonial Card */
 .testimonial-card {
-  background-color: #ffffff !important; /* ensures white card */
+  background-color: #ffffff !important;
   border-radius: 16px;
   padding: 40px 30px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
@@ -1419,7 +1382,6 @@ section {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
 }
 
-/* Testimonial Quote */
 .testimonial-quote {
   font-size: 1rem;
   color: #444;
@@ -1427,7 +1389,6 @@ section {
   margin-bottom: 30px;
 }
 
-/* Author Section */
 .testimonial-author {
   display: flex;
   align-items: center;
@@ -1464,7 +1425,6 @@ section {
   color: #D9D9D9;
 }
 
-/* Carousel Controls */
 .testimonials-prev,
 .testimonials-next {
   position: absolute;
@@ -1498,7 +1458,6 @@ section {
   right: 10%;
 }
 
-/* Pagination Dots */
 .testimonials-indicators {
   display: flex;
   justify-content: center;
@@ -1522,7 +1481,6 @@ section {
   border-radius: 6px;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .section-heading {
     font-size: 1.6rem;
@@ -1543,6 +1501,7 @@ section {
     margin-top: 20px;
   }
 }
+
 /* ======================================== */
 /* BLOG SECTION */
 /* ======================================== */
@@ -1553,7 +1512,6 @@ section {
   text-align: center;
 }
 
-/* Section Header */
 .section-heading {
   font-size: 2.2rem;
   font-weight: 700;
@@ -1569,9 +1527,8 @@ section {
   margin: 0 auto 60px;
 }
 
-/* Blog Card */
 .blog-card {
-  background-color: #ffffff !important; /* fixes black background */
+  background-color: #ffffff !important;
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
@@ -1586,7 +1543,6 @@ section {
   transform: translateY(-6px);
 }
 
-/* Blog Card Image */
 .blog-card-image {
   width: 100%;
   height: 220px;
@@ -1606,7 +1562,6 @@ section {
   transform: scale(1.05);
 }
 
-/* Blog Card Body */
 .blog-card-body {
   text-align: left;
   padding: 24px;
@@ -1640,7 +1595,6 @@ section {
   margin-bottom: 16px;
 }
 
-/* Blog Tags */
 .blog-card-tags {
   display: flex;
   flex-wrap: wrap;
@@ -1663,7 +1617,6 @@ section {
   color: #fff;
 }
 
-/* View More Link */
 .view-more-link {
   display: inline-flex;
   align-items: center;
@@ -1690,7 +1643,6 @@ section {
   transform: translateX(4px);
 }
 
-/* Responsive Design */
 @media (max-width: 992px) {
   .blog-section {
     padding: 80px 0;
@@ -1751,9 +1703,6 @@ section {
 }
 
 /* ======================================== */
-/* FAQ SECTION */
-/* ======================================== */
-/* ======================================== */
 /* FAQ SECTION                              */
 /* ======================================== */
 
@@ -1761,7 +1710,6 @@ section {
   background-color: #ffffff;
 }
 
-/* --- Left Sidebar Typography --- */
 .faq-sidebar-title {
   font-size: clamp(2rem, 3.5vw, 2.75rem);
   font-weight: 800;
@@ -1771,7 +1719,7 @@ section {
 }
 
 .faq-sidebar-description {
-  font-size: 1rem;
+  font-size: 14px;
   color: #4B5563;
   margin-top: 1rem;
 }
@@ -1791,7 +1739,6 @@ section {
   color: #15B2F5;
 }
 
-/* --- Accordion Container --- */
 .faq-accordion {
   display: flex;
   flex-direction: column;
@@ -1799,13 +1746,12 @@ section {
 }
 
 .faq-accordion-item {
-  border: none !important; /* Removes Bootstrap border */
+  border: none !important;
   background-color: transparent;
   border-radius: 12px !important;
   overflow: hidden;
 }
 
-/* --- Accordion Header Button --- */
 .faq-accordion-button {
   background-color: transparent !important;
   color: #374151 !important;
@@ -1818,15 +1764,13 @@ section {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Active State Background */
 .faq-accordion-button:not(.collapsed) {
-  background-color: #F4F7FB !important; /* Extremely light blue-gray */
+  background-color: #F4F7FB !important;
   color: #1F3584 !important;
   border-bottom-left-radius: 0 !important;
   border-bottom-right-radius: 0 !important;
 }
 
-/* Custom Navy Chevron SVG */
 .faq-accordion-button::after {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231F3584' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'%3e%3cpath d='M2 5l6 6 6-6'/%3e%3c/svg%3e") !important;
   background-size: 1.2rem;
@@ -1837,23 +1781,21 @@ section {
   transform: rotate(-180deg);
 }
 
-/* --- Accordion Body --- */
 .faq-accordion-body {
   background-color: #F4F7FB;
   color: #6B7280;
-  padding: 0 1.5rem 1.5rem 1.5rem; /* Flush with header, deep padding on bottom */
+  padding: 0 1.5rem 1.5rem 1.5rem;
   font-size: 0.95rem;
   line-height: 1.7;
   border: none;
 }
 
-/* Mobile Adjustments */
 @media (max-width: 991.98px) {
   .faq-sidebar {
     text-align: center !important;
   }
   .faq-sidebar-title br {
-    display: none; /* Allows text to flow naturally on mobile */
+    display: none;
   }
   .faq-accordion-button {
     padding: 1.25rem 1rem !important;
@@ -1863,12 +1805,12 @@ section {
     padding: 0 1rem 1.25rem 1rem;
   }
 }
+
 /* ======================================== */
 /* FINAL CTA SECTION */
 /* ======================================== */
 .final-cta-section {
   background-color: #0E1A4F;
-  /* This creates the angled tab shape at the top left of the section */
   clip-path: polygon(0 60px, 150px 60px, 180px 0, 100% 0, 100% 100%, 0 100%);
   padding-top: 60px;
   position: relative;
@@ -1887,7 +1829,6 @@ section {
   margin-bottom: 30px;
 }
 
-/* Checklist Inline styling */
 .final-cta-checklist {
   display: flex;
   flex-wrap: wrap;
@@ -1907,7 +1848,6 @@ section {
   font-weight: 500;
 }
 
-/* Cyan Pill Button with white circle icon */
 .btn-primary-pill {
   background-color: #15B2F5;
   color: #ffffff;
@@ -1939,40 +1879,53 @@ section {
 .final-cta-image-col {
   display: flex;
   justify-content: flex-end;
-  align-items: flex-end; /* Locks image to the bottom of the section */
+  align-items: flex-end;
 }
 
 .final-cta-image {
   width: 100%;
   max-width: 600px;
   object-fit: contain;
-  margin-bottom: -10px; /* Removes gap at the bottom */
+  margin-bottom: -10px;
 }
-
 
 /* ======================================== */
 /* FOOTER SECTION */
 /* ======================================== */
+/* ======================================== */
+/* FOOTER SECTION (UPDATED TO FIGMA SPEC)   */
+/* ======================================== */
+
 .footer-section {
-  background-color: #15B2F5; /* Vibrant Cyan Background */
+  background-color: #15B2F5; /* Theme vibrant cyan */
   color: #ffffff;
   font-family: 'Inter', sans-serif;
+  width: 100%;
+  overflow-x: hidden;
 }
 
-/* Newsletter Section */
 .footer-newsletter {
-  padding: 60px 0;
+  padding: 60px 0 30px 0;
+}
+
+/* Glassmorphic Rounded Card Container from your Figma Design */
+.newsletter-card-wrapper {
+  background-color: rgba(255, 255, 255, 0.15); /* Soft light-blue semi-transparent overlay */
+  border-radius: 20px; /* Smooth rounded corners */
+  padding: 28px 40px; /* Interior breathing room */
+  width: 100%;
 }
 
 .newsletter-title {
   font-size: 24px;
   font-weight: 700;
-  margin-bottom: 10px;
+  color: #ffffff;
+  margin-bottom: 8px;
 }
 
 .newsletter-description {
-  font-size: 15px;
-  opacity: 0.9;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
   margin: 0;
 }
 
@@ -1981,12 +1934,13 @@ section {
   justify-content: flex-end;
 }
 
-/* Pill Shaped Newsletter Input */
+/* White Pill Container */
 .newsletter-input-wrapper {
   background-color: #ffffff;
-  border-radius: 50px;
-  padding: 6px;
+  border-radius: 100px; /* Forces the perfect capsule shape */
+  padding: 6px 6px 6px 20px; /* Sneaks the button in cleanly with side padding */
   display: flex;
+  align-items: center;
   width: 100%;
   max-width: 450px;
 }
@@ -1994,48 +1948,52 @@ section {
 .newsletter-input {
   border: none;
   background: transparent;
-  padding: 10px 20px;
+  padding: 0;
+  font-size: 14px;
   flex-grow: 1;
   outline: none;
-  color: #333;
+  color: #333333;
 }
 
 .newsletter-input::placeholder {
-  color: #999;
+  color: #9aa6b8;
 }
 
+/* Blue Pill Subscribe Button */
 .btn-subscribe {
   background-color: #15B2F5;
   color: #ffffff;
   border: none;
-  border-radius: 50px;
-  padding: 10px 24px;
-  font-weight: 600;
-  transition: 0.3s;
+  border-radius: 100px !important; /* Perfect capsule pill corner matching Figma */
+  padding: 10px 28px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
 }
 
 .btn-subscribe:hover {
-  background-color: #0d9bd6;
-  color: #fff;
+  background-color: #0ea5e9;
+  color: #ffffff;
 }
 
-/* Footer Divider line */
 .footer-divider {
-  border-top: 1px dashed rgba(255, 255, 255, 0.4);
+  border-top: 1px dashed rgba(255, 255, 255, 0.3);
   width: 100%;
+  margin: 10px 0;
 }
 
-/* Main Footer Area */
+/* Main Footer Spacing */
 .footer-main {
-  padding: 60px 0 40px 0;
+  padding: 50px 0 40px 0;
 }
 
 .footer-logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 10px;
   font-size: 24px;
-  font-weight: 700;
+  font-weight: 800;
   color: #ffffff;
   text-decoration: none;
 }
@@ -2047,27 +2005,28 @@ section {
 .footer-description {
   font-size: 14px;
   line-height: 1.6;
-  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .footer-social {
   display: flex;
-  gap: 20px;
+  gap: 16px;
 }
 
-.footer-social a {
-  color: #ffffff;
-  transition: 0.3s;
+.footer-social-link {
+  transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
-.footer-social a:hover {
-  opacity: 0.7;
+.footer-social-link:hover {
+  opacity: 0.8;
+  transform: translateY(-1px);
 }
 
 .footer-col-title {
-  font-size: 18px;
+  font-size: 16px; /* Slightly larger, highly readable header */
   font-weight: 700;
   margin-bottom: 24px;
+  color: #ffffff;
 }
 
 .footer-links {
@@ -2080,57 +2039,96 @@ section {
 }
 
 .footer-links a {
-  color: #ffffff;
+  color: rgba(255, 255, 255, 0.85);
   text-decoration: none;
-  font-size: 15px;
-  opacity: 0.9;
-  transition: 0.3s;
+  font-size: 15px; /* Larger, readable font */
+  transition: color 0.2s ease;
 }
 
 .footer-links a:hover {
-  opacity: 1;
+  color: #ffffff;
   text-decoration: underline;
 }
 
-/* Copyright Area */
 .footer-copyright {
   text-align: center;
   padding: 24px 0;
-  font-size: 13px;
-  opacity: 0.8;
+  font-size: 14px; /* Proportional copyright sizing */
+  color: rgba(255, 255, 255, 0.8);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Responsive Overrides */
-@media (max-width: 992px) {
-  .final-cta-section {
-    clip-path: none; /* Remove angled tab on small screens */
-    padding-top: 40px;
+/* ======================================== */
+/* RESPONSIVE VIEWPORT & MOBILE ALIGNMENTS   */
+/* ======================================== */
+
+@media (max-width: 991.98px) {
+  .footer-newsletter {
+    padding: 40px 0 20px 0;
   }
-  
-  .final-cta-content {
-    text-align: center;
+
+  .newsletter-card-wrapper {
+    padding: 24px 20px;
   }
-  
-  .final-cta-checklist {
-    justify-content: center;
-  }
-  
+
   .newsletter-text {
-    text-align: center;
-    margin-bottom: 20px;
+    text-align: center !important;
+    margin-bottom: 24px;
   }
-  
+
   .newsletter-form-col {
-    justify-content: center;
+    justify-content: center !important;
+  }
+
+  /* Center alignment for the brand, socials, and description on mobile */
+  .footer-brand-col {
+    text-align: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .footer-description {
+    text-align: center !important;
+  }
+
+  .footer-social {
+    justify-content: center !important;
+    margin: 1.5rem auto 0 !important;
+  }
+
+  .footer-col {
+    text-align: right; /* Keeps company and legal links structurally aligned in side-by-side columns */
   }
 }
 
+@media (max-width: 575.98px) {
+  .newsletter-title {
+    font-size: 20px;
+  }
+
+  .newsletter-input-wrapper {
+    flex-direction: column;
+    border-radius: 16px; /* Smooth rounded card shape on narrow devices */
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .newsletter-input {
+    width: 100%;
+    text-align: center;
+    padding: 4px 0;
+  }
+
+  .btn-subscribe {
+    width: 100%; /* Spans full width on mobile for easy tap target */
+  }
+}
 /* ======================================== */
 /* COMPREHENSIVE RESPONSIVE OPTIMIZATION */
-/* Fine-tuned for all breakpoints */
 /* ======================================== */
 
-/* Extra Small Devices (320px - 374px) */
 @media (max-width: 374px) {
     html {
         font-size: 14px;
@@ -2159,7 +2157,6 @@ section {
         font-size: 0.875rem;
     }
 
-    /* Reduce padding on cards */
     .service-card,
     .blog-card,
     .feature-item-box,
@@ -2168,7 +2165,6 @@ section {
     }
 }
 
-/* Small Devices (375px - 424px) */
 @media (min-width: 375px) and (max-width: 424px) {
     html {
         font-size: 14px;
@@ -2181,7 +2177,6 @@ section {
     }
 }
 
-/* Small-Medium Devices (425px - 575px) */
 @media (min-width: 425px) and (max-width: 575px) {
     html {
         font-size: 15px;
@@ -2194,7 +2189,18 @@ section {
     }
 }
 
-/* Medium Devices (576px - 767px) */
+@media (min-width: 425px) and (max-width: 575.98px) {
+    .newsletter-input-wrapper {
+        height: auto;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .btn-subscribe {
+        width: 100%;
+    }
+}
+
 @media (min-width: 576px) and (max-width: 767px) {
     html {
         font-size: 16px;
@@ -2217,7 +2223,6 @@ section {
     }
 }
 
-/* Large Devices (768px - 991px) */
 @media (min-width: 768px) and (max-width: 991px) {
     .container {
         max-width: 720px;
@@ -2233,32 +2238,27 @@ section {
         padding-right: 12px;
     }
 
-    /* Optimize grid gaps */
     .row.g-4 {
         gap: 1.5rem;
     }
 }
 
-/* Extra Large Devices (992px - 1199px) */
 @media (min-width: 992px) and (max-width: 1199px) {
     .container {
         max-width: 960px;
     }
 
-    /* Tighten spacing slightly */
     :root {
         --space-xl: 5rem;
     }
 }
 
-/* XXL Devices (1200px - 1399px) */
 @media (min-width: 1200px) and (max-width: 1399px) {
     .container {
         max-width: 1140px;
     }
 }
 
-/* Ultra-Large Devices (1400px+) */
 @media (min-width: 1400px) {
     .container {
         max-width: 1320px;
@@ -2293,13 +2293,11 @@ body {
     overflow-x: hidden;
 }
 
-/* Prevent overflow on images */
 img {
     max-width: 100%;
     height: auto;
 }
 
-/* Prevent table overflow */
 table {
     width: 100%;
     overflow-x: auto;
@@ -2322,7 +2320,7 @@ table {
 }
 
 /* ======================================== */
-/* DARK MODE SUPPORT (Optional) */
+/* DARK MODE SUPPORT */
 /* ======================================== */
 
 @media (prefers-color-scheme: dark) {
@@ -2347,7 +2345,6 @@ table {
 /* ======================================== */
 
 @media print {
-    /* Hide navigation and buttons */
     .navbar-custom,
     .footer-section,
     .btn-primary-cta,
@@ -2357,7 +2354,6 @@ table {
         display: none !important;
     }
 
-    /* Optimize for print */
     body {
         font-size: 12pt;
         line-height: 1.5;
@@ -2402,7 +2398,6 @@ table {
 /* ======================================== */
 
 @media (hover: none) and (pointer: coarse) {
-    /* Increase tap targets for mobile */
     .btn-primary-cta,
     .footer-link,
     .nav-link {
@@ -2411,22 +2406,16 @@ table {
         align-items: center;
     }
 
-    /* Disable hover effects on touch devices */
     .service-card:hover,
     .blog-card:hover,
     .feature-item-box:hover {
         transform: none;
     }
 
-    /* Simplify hover states */
     a:active {
         opacity: 0.8;
     }
 }
-
-/* ======================================== */
-/* END OF RESPONSIVE OPTIMIZATION */
-/* ======================================== */
 
 /* ======================================== */
 /* GLOBAL VARIABLES & BASE TYPOGRAPHY       */
@@ -2492,10 +2481,10 @@ a {
 .hero-section {
   min-height: 100vh;
   background-color: var(--primary-navy);
-  padding-top: 140px; 
+  padding-top: 140px;
   padding-bottom: 60px;
   display: flex;
-  align-items: center; 
+  align-items: center;
   position: relative;
 }
 
@@ -2508,7 +2497,7 @@ a {
 
 .hero-vertical-card {
   width: 100%;
-  height: 580px; 
+  height: 580px;
   object-fit: cover;
   border-radius: 24px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
@@ -2573,15 +2562,14 @@ a {
 }
 
 /* ======================================== */
-/* HERO INLINE FEATURES (FIXED ALIGNMENT)   */
+/* HERO INLINE FEATURES */
 /* ======================================== */
 .hero-features-inline {
-  margin-top: 3.5rem; 
+  margin-top: 3.5rem;
   padding-top: 2rem;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Hardcoded to guarantee perfect horizontal alignment */
 .inline-feature-icon {
   width: 40px;
   height: 40px;
@@ -2617,7 +2605,6 @@ a {
 
 /* ======================================== */
 /* FIGMA MATCH PASS                         */
-/* Final overrides aligned to supplied HomePro reference */
 /* ======================================== */
 :root {
   --figma-navy: #14245a;
@@ -2629,7 +2616,6 @@ a {
   --figma-max: 1140px;
 }
 
-/* Minimal local Bootstrap fallback for offline previews. */
 .container,
 .container-fluid {
   width: 100%;
@@ -3073,22 +3059,24 @@ h6,
   box-shadow: none;
 }
 
-.service-icon {
-  width: 42px;
-  height: 42px;
-  margin-bottom: 18px;
-  border-radius: 50%;
-  background: var(--figma-navy);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* Consolidated & Specific Figma Dimensions (Forces Rounded Squares) */
+.services-section .service-card .service-icon {
+  width: 64px !important;
+  height: 64px !important;
+  margin-bottom: 18px !important;
+  border-radius: 16px !important; /* Forces the squircle shape on your page */
+  background: var(--figma-navy) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
 }
 
-.service-icon img {
-  width: 22px;
-  height: 22px;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
+/* Force precise dimensions for images inside icons */
+.services-section .service-card .service-icon img {
+  width: 32px !important;
+  height: 32px !important;
+  object-fit: contain !important;
+  filter: brightness(0) invert(1) !important;
 }
 
 .service-title {
@@ -3215,7 +3203,7 @@ h6,
 }
 
 .step-title {
-  font-size: 15px !important;
+  font-size: 20px !important;
   line-height: 1.25;
 }
 
@@ -3504,7 +3492,7 @@ h6,
 .newsletter-input-wrapper {
   height: 48px;
   padding: 6px;
-  border-radius: 10px;
+  border-radius: 25px;
   background: #fff;
 }
 
@@ -3542,7 +3530,8 @@ h6,
 .footer-links a,
 .footer-copyright p {
   color: rgba(255, 255, 255, 0.84);
-  font-size: 13px;
+  font-size: 18px;
+  line-height: 28px;
 }
 
 .footer-social-link img {
